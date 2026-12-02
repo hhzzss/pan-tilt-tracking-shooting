@@ -4,6 +4,12 @@
 
 整理现有的 DshanPI CanMV-K230 V3 MicroPython 例程、目标检测部署脚本、模型配置和说明文档。原始代码中的作者及许可声明均予以保留；本仓库不是厂商资料全集，也不是完整 CanMV / EdgeOS SDK。
 
+## 视觉部分实物图
+
+<img src="docs/images/vision-hardware.png" alt="视觉部分实物图：K230 开发板、摄像头与二维云台" width="600">
+
+K230 开发板、摄像头及二维云台的实际安装与连接。
+
 ## 完整实验的运行入口
 
 1. [完整项目与部署顺序](docs/完整实验项目.md)。
